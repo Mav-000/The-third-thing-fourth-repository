@@ -1,2 +1,2 @@
-# The-third-thing-fourth-repository
+# series 3
 A third challenge thing
